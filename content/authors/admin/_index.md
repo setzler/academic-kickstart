@@ -60,7 +60,7 @@ email: ""
 
 **Topics of Interest:**
 - Labor market power and
-    - mergers, collusion, and conduct in labor markets (see [7](https://www.bradleysetzler.com/files/Setzler-Mergers.pdf), [8](https://www.bradleysetzler.com/publication/labor-conduct/));
+    - mergers, collusion, and conduct in labor markets (see [7](https://www.bradleysetzler.com/files/Setzler-Mergers.pdf), [8](https://www.bradleysetzler.com/files/Rubens-Setzler-Yeh.pdf));
 	- its interactions with product market power (see [5](https://www.bradleysetzler.com/files/Kroft-Luo-Mogstad-Setzler.pdf), [7](https://www.bradleysetzler.com/files/Setzler-Mergers.pdf));
     - worker sorting to firms and job amenities (see [3](https://www.bradleysetzler.com/files/Lamadon-Mogstad-Setzler.pdf), [4](https://www.bradleysetzler.com/files/BHLMM-Setzler.pdf), [9](https://www.bradleysetzler.com/publication/labor-preferences/)).
 - Labor market adjustment to
