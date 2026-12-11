@@ -3,7 +3,7 @@
 
 title: "Conduct in US Labor Markets"
 authors: [Michael Rubens, admin, Chen Yeh]
-date: "2026-11-01T00:00:00Z"
+date: "2026-12-01T00:00:00Z"
 doi: ""
 weight: 10
 
@@ -20,7 +20,7 @@ publication_types: ["1"]
 publication: ""
 publication_short: ""
 
-# abstract: Coming soon. 
+abstract: "A consensus has emerged that many labor markets are not perfectly competitive. What assumption replaces perfect competition? We develop a scalable framework for testing which labor market conduct best fits the data. Our approach distinguishes among perfect competition, monopsonistic competition, oligopsonistic competition, full collusion, and partial collusion, which combines oligopsonistic and collusive elements. It is scalable in that it can be applied market by market in administrative data using only five commonly-available variables: employment, wages, revenues, a market identifier, and a labor demand shifter. Applying it to thousands of industry-commuting zone labor markets in U.S. Census micro-data, we find 22 percent of employment is in markets best characterized by monopsonistic competition, 45 percent by oligopsonistic competition, 34 percent by partial collusion, and under 1 percent by full collusion. Compared to imposing any single unilateral conduct on all markets, letting each market operate under its best-fitting conduct yields stronger markdowns on average and in both tails of the distribution. Collusion is more prevalent in markets with fewer competitors, lower entry and exit rates, and less dispersed productivity. Applying the test to six case studies of markets with allegations of employer collusion, we find collusion fits best in all six."
 
 # Summary. An optional shortened abstract.
 summary: "Newly available to present in 2026. Presentations: ASSA, Berkeley, Minneapolis Fed, Oslo Labor Workshop, U of Oslo, Stanford SITE, Tilburg. *Working paper expected by December 2026.*"
@@ -34,7 +34,7 @@ featured: false
 #   Uncomment and edit lines below to show custom links.
 
 links: 
-url_pdf: 
+url_pdf: "files/Rubens-Setzler-Yeh.pdf"
 url_code:
 url_dataset:
 url_poster:
