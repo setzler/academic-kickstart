@@ -34,6 +34,10 @@ featured: false
 #   Uncomment and edit lines below to show custom links.
 
 links: 
+- name: NBER 
+  url: https://www.nber.org/papers/w36153
+  icon_pack:
+  icon:
 url_pdf: "files/Rubens-Setzler-Yeh.pdf"
 url_code:
 url_dataset:
